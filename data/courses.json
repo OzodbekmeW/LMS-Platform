@@ -1,0 +1,19 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "name": "Python dasturlash",
+            "teacher_id": null
+        },
+        {
+            "id": 2,
+            "name": "Web dasturlash",
+            "teacher_id": null
+        },
+        {
+            "id": 3,
+            "name": "Ma'lumotlar bazasi",
+            "teacher_id": null
+        }
+    ]
+}

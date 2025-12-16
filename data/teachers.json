@@ -1,0 +1,14 @@
+{
+    "teachers": [
+        {
+            "id": 1,
+            "username": "qwerty",
+            "password": "qwerty",
+            "full_name": "ozodbek",
+            "role": "teacher",
+            "created_at": "2025-12-16 20:01:25",
+            "subject": "Math",
+            "courses": []
+        }
+    ]
+}

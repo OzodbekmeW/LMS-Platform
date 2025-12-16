@@ -1,0 +1,25 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "username": "anasxon",
+            "password": "qwerty",
+            "full_name": "Anasxon Ummtaliyev",
+            "role": "student",
+            "created_at": "2025-12-16 19:59:33",
+            "group": "24-411",
+            "enrolled_courses": [],
+            "photo": "ima"
+        },
+        {
+            "id": 2,
+            "username": "xoji123",
+            "password": "xoji123",
+            "full_name": "xoji",
+            "role": "student",
+            "created_at": "2025-12-16 20:07:57",
+            "group": "24-411",
+            "enrolled_courses": []
+        }
+    ]
+}
